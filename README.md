@@ -4,6 +4,12 @@ Juego de memoria desarrollado con HTML5, Sass y JavaScript
 como parte de mi formación en Desarrollo Full Stack
 en Conquer Blocks.
 
+## Vista previa
+
+[![Vista previa de Couple Game](./docs/preview-couple-game.png)](https://neusgil.github.io/couple-game/)
+
+🌐 **[Jugar online](https://neusgil.github.io/couple-game/)**
+
 ## Descripción
 
 El objetivo del juego es encontrar las 15 parejas de colores
@@ -37,8 +43,6 @@ organizado en 6 columnas y 5 filas.
 - CSS Grid
 - Flexbox
 - Metodología BEM
-
-N
 
 ## Objetivo de aprendizaje
 
